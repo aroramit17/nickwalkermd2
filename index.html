@@ -15,11 +15,13 @@
 <!-- TOP BAR -->
 <div class="topbar">
   <div class="container">
-    <span>Now welcoming new patients · Frisco, Texas</span>
+    <span data-i18n="topbar.welcome">Now welcoming new patients · Frisco, Texas</span>
     <span class="topbar-right">
-      <a href="#">Patient Portal</a>
+      <a href="#" data-i18n="topbar.portal">Patient Portal</a>
       <span class="topbar-dot">·</span>
-      <a href="#">Hablamos Español</a>
+      <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language">
+        <span class="lang-en">Español</span><span class="lang-es">English</span>
+      </button>
       <span class="topbar-dot">·</span>
       <a href="tel:4698998758" class="topbar-tel">(469) 899‑8758</a>
     </span>
@@ -30,20 +32,30 @@
 <header class="nav" id="site-nav">
   <div class="container nav-inner">
     <nav class="nav-links">
-      <a href="#procedures">Procedures</a>
-      <a href="#doctor">Dr. Walker</a>
-      <a href="#results">Results</a>
+      <a href="#procedures" data-i18n="nav.procedures">Procedures</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+      <a href="gallery.html" data-i18n="nav.results">Results</a>
     </nav>
-    <a href="#" class="nav-logo">
-      <div class="nav-logo-mark">WALKER</div>
-      <div class="nav-logo-sub">plastic surgery · frisco</div>
+    <a href="index.html" class="nav-logo" aria-label="Walker Plastic Surgery — home">
+      <img src="images/logo.png" alt="Walker Plastic Surgery & Medspa" class="nav-logo-img">
     </a>
     <nav class="nav-links nav-links--right">
-      <a href="#medspa">Med Spa</a>
-      <a href="#journey">Patient Experience</a>
-      <a href="#journal">Journal</a>
-      <a href="#contact" class="btn-outline">Schedule</a>
+      <div class="nav-dropdown" data-dropdown>
+        <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+          <span data-i18n="nav.medspa">Med Spa</span>
+          <span class="nav-caret" aria-hidden="true">▾</span>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="medspa-laser.html" role="menuitem" data-i18n="nav.laser">Laser Treatments</a>
+          <a href="medspa-dermabrasion.html" role="menuitem" data-i18n="nav.dermabrasion">Dermabrasion</a>
+        </div>
+      </div>
+      <a href="#journal" data-i18n="nav.journal">Journal</a>
+      <a href="#contact" class="btn-outline" data-i18n="nav.schedule">Schedule</a>
     </nav>
+    <button class="nav-mobile-toggle" id="nav-mobile-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
@@ -54,70 +66,47 @@
       <div class="hero-text">
         <div class="hero-eyebrow">
           <span class="rule-line"></span>
-          <span class="eyebrow eyebrow--gold">Est. 2018 · Board Certified</span>
+          <span class="eyebrow eyebrow--gold" data-i18n="hero.eyebrow">Est. 2018 · Board Certified</span>
         </div>
-        <h1 class="display hero-h1">
+        <h1 class="display hero-h1" data-i18n-html="hero.h1">
           The art of<br>
           <span class="ital">natural</span> result.
         </h1>
-        <p class="hero-lede">
+        <p class="hero-lede" data-i18n="hero.lede">
           Bespoke aesthetic and reconstructive surgery from Dr. Nicholas Walker — a board‑certified plastic surgeon practicing in Frisco, Texas, where every procedure is tailored to the individual.
         </p>
         <div class="hero-cta-row">
-          <a href="#contact" class="btn-primary">Request a Consultation</a>
-          <a href="#results" class="btn-link">View Results →</a>
+          <a href="#contact" class="btn-primary" data-i18n="cta.consult">Request a Consultation</a>
+          <a href="gallery.html" class="btn-link" data-i18n="cta.results">View Results →</a>
         </div>
         <div class="hero-stats">
           <div>
             <div class="hero-stat-num">3,200+</div>
-            Procedures
+            <span data-i18n="stat.procedures">Procedures</span>
           </div>
           <div>
             <div class="hero-stat-num">14<small>yrs</small></div>
-            Experience
+            <span data-i18n="stat.experience">Experience</span>
           </div>
           <div>
             <div class="hero-stat-num">4.9★</div>
-            Patient Rating
+            <span data-i18n="stat.rating">Patient Rating</span>
           </div>
         </div>
       </div>
 
       <div class="hero-img-wrap">
-        <div class="ph">
-          <span class="ph-label">Editorial portrait — model or Dr. Walker</span>
-        </div>
+        <img src="images/nick.png" alt="Dr. Nick Walker, MD — Walker Plastic Surgery, Frisco TX" class="hero-img">
         <div class="hero-feature-card">
-          <div class="eyebrow eyebrow--gold">Featured</div>
-          <div class="hero-feature-title">Deep‑plane facelift, refined for the modern face.</div>
-          <a href="#" class="hero-feature-link">Read more →</a>
+          <div class="eyebrow eyebrow--gold" data-i18n="hero.feature.kicker">Featured</div>
+          <div class="hero-feature-title" data-i18n="hero.feature.title">Deep‑plane facelift, refined for the modern face.</div>
+          <a href="gallery.html" class="hero-feature-link" data-i18n="hero.feature.link">Read more →</a>
         </div>
       </div>
     </div>
 
     <div class="marquee">
-      <div class="marquee-track">
-        <span class="marquee-item">American Board of Plastic Surgery <span class="marquee-dot"></span></span>
-        <span class="marquee-item">American Society of Plastic Surgeons <span class="marquee-dot"></span></span>
-        <span class="marquee-item">Texas Society of Plastic Surgeons <span class="marquee-dot"></span></span>
-        <span class="marquee-item">Wake Forest University · Trained <span class="marquee-dot"></span></span>
-        <span class="marquee-item">LSU Medical · MD <span class="marquee-dot"></span></span>
-        <span class="marquee-item">Top Plastic Surgeon DFW 2024 <span class="marquee-dot"></span></span>
-        <span class="marquee-item">Castle Connolly Top Doctor <span class="marquee-dot"></span></span>
-        <span class="marquee-item">American Board of Plastic Surgery <span class="marquee-dot"></span></span>
-        <span class="marquee-item">American Society of Plastic Surgeons <span class="marquee-dot"></span></span>
-        <span class="marquee-item">Texas Society of Plastic Surgeons <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">American Board of Plastic Surgery <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">American Society of Plastic Surgeons <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">Texas Society of Plastic Surgeons <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">Wake Forest University · Trained <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">LSU Medical · MD <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">Top Plastic Surgeon DFW 2024 <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">Castle Connolly Top Doctor <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">American Board of Plastic Surgery <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">American Society of Plastic Surgeons <span class="marquee-dot"></span></span>
-        <span class="marquee-item" aria-hidden="true">Texas Society of Plastic Surgeons <span class="marquee-dot"></span></span>
-      </div>
+      <div class="marquee-track" id="marquee-track"></div>
     </div>
   </div>
 </section>
@@ -129,13 +118,13 @@
       <div>
         <div class="section-eyebrow">
           <span class="rule-line"></span>
-          <span class="eyebrow eyebrow--gold">I · Procedures</span>
+          <span class="eyebrow eyebrow--gold" data-i18n="proc.kicker">I · Procedures</span>
         </div>
-        <h2 class="display section-h2">
+        <h2 class="display section-h2" data-i18n-html="proc.h2">
           Crafted around<br><span class="ital">your anatomy.</span>
         </h2>
       </div>
-      <p class="section-head-blurb">
+      <p class="section-head-blurb" data-i18n="proc.blurb">
         Dr. Walker's practice spans cosmetic and reconstructive surgery of the face, breast and body — alongside an in‑house Med Spa for ongoing care. Each plan is customized in consultation, in private.
       </p>
     </div>
@@ -178,9 +167,7 @@
   <div class="container">
     <div class="doctor-grid">
       <div class="doctor-figure">
-        <div class="ph">
-          <span class="ph-label">Dr. Walker portrait</span>
-        </div>
+        <img src="images/nick.png" alt="Dr. Nick Walker portrait" class="doctor-img">
         <div class="doctor-signature">
           <div class="doctor-signature-label">Surgeon</div>
           Nicholas Walker, MD
@@ -189,46 +176,28 @@
       <div>
         <div class="section-eyebrow">
           <span class="rule-line"></span>
-          <span class="eyebrow eyebrow--gold-bright">II · The Surgeon</span>
+          <span class="eyebrow eyebrow--gold-bright" data-i18n="dr.kicker">II · The Surgeon</span>
         </div>
-        <h2 class="display section-h2--small">
+        <h2 class="display section-h2--small" data-i18n-html="dr.h2">
           A decade of<br>practice. A<br><span class="ital">lifetime</span> of detail.
         </h2>
-        <p class="doctor-body doctor-body--first">
+        <p class="doctor-body doctor-body--first" data-i18n="dr.body1">
           Dr. Walker earned his medical degree at LSU School of Medicine before completing rigorous plastic surgery training at Wake Forest University. He has authored peer‑reviewed work on body contouring, breast reconstruction and facial aesthetics, and has lectured at meetings nationwide.
         </p>
-        <p class="doctor-body doctor-body--second">
+        <p class="doctor-body doctor-body--second" data-i18n="dr.body2">
           His philosophy is unfussy: a beautiful result is one that doesn't announce itself.
         </p>
 
         <div class="creds">
-          <div class="creds-cell">
-            <div class="eyebrow">Board Certified</div>
-            <div class="creds-value">American Board of Plastic Surgery</div>
-          </div>
-          <div class="creds-cell">
-            <div class="eyebrow">Fellowship</div>
-            <div class="creds-value">Wake Forest University</div>
-          </div>
-          <div class="creds-cell">
-            <div class="eyebrow">Medical Degree</div>
-            <div class="creds-value">LSU School of Medicine</div>
-          </div>
-          <div class="creds-cell">
-            <div class="eyebrow">Memberships</div>
-            <div class="creds-value">ASPS · TSPS · ASAPS</div>
-          </div>
-          <div class="creds-cell">
-            <div class="eyebrow">Publications</div>
-            <div class="creds-value">12+ Peer‑Reviewed Articles</div>
-          </div>
-          <div class="creds-cell">
-            <div class="eyebrow">Languages</div>
-            <div class="creds-value">English · Spanish</div>
-          </div>
+          <div class="creds-cell"><div class="eyebrow">Board Certified</div><div class="creds-value">American Board of Plastic Surgery</div></div>
+          <div class="creds-cell"><div class="eyebrow">Fellowship</div><div class="creds-value">Wake Forest University</div></div>
+          <div class="creds-cell"><div class="eyebrow">Medical Degree</div><div class="creds-value">LSU School of Medicine</div></div>
+          <div class="creds-cell"><div class="eyebrow">Memberships</div><div class="creds-value">ASPS · TSPS · DSPS</div></div>
+          <div class="creds-cell"><div class="eyebrow">Recognition</div><div class="creds-value">Texas Super Doctors Rising Stars 2025</div></div>
+          <div class="creds-cell"><div class="eyebrow">Languages</div><div class="creds-value">English · Spanish</div></div>
         </div>
 
-        <a href="#" class="doctor-link">Meet Dr. Walker →</a>
+        <a href="about.html" class="doctor-link" data-i18n="dr.cta">Meet Dr. Walker →</a>
       </div>
     </div>
   </div>
@@ -241,23 +210,43 @@
       <div>
         <div class="section-eyebrow">
           <span class="rule-line"></span>
-          <span class="eyebrow eyebrow--gold">III · Results</span>
+          <span class="eyebrow eyebrow--gold" data-i18n="res.kicker">III · Results</span>
         </div>
-        <h2 class="display section-h2">
+        <h2 class="display section-h2" data-i18n-html="res.h2">
           Before, after,<br><span class="ital">always honest.</span>
         </h2>
       </div>
-      <div class="tab-pills" role="tablist">
-        <button class="tab-pill is-active" data-results-tab="Face">Face</button>
-        <button class="tab-pill" data-results-tab="Breast">Breast</button>
-        <button class="tab-pill" data-results-tab="Body">Body</button>
-      </div>
     </div>
 
-    <div class="gallery-grid" id="gallery-grid"></div>
+    <div class="gallery-grid gallery-grid--full">
+      <figure class="ba-card">
+        <img src="images/ba-lipo.png" alt="Liposuction before and after" loading="lazy">
+        <figcaption><span class="ba-name">Liposuction</span><span class="eyebrow">Case 01</span></figcaption>
+      </figure>
+      <figure class="ba-card">
+        <img src="images/ba-bodylift.png" alt="Body lift, liposuction and BodyTite before and after" loading="lazy">
+        <figcaption><span class="ba-name">Body Lift &amp; Lipo</span><span class="eyebrow">Case 02</span></figcaption>
+      </figure>
+      <figure class="ba-card">
+        <img src="images/ba-facelift.png" alt="Face & neck lift before and after" loading="lazy">
+        <figcaption><span class="ba-name">Face &amp; Neck Lift</span><span class="eyebrow">Case 03</span></figcaption>
+      </figure>
+      <figure class="ba-card">
+        <img src="images/ba-rhinoplasty.png" alt="Rhinoplasty before and after" loading="lazy">
+        <figcaption><span class="ba-name">Rhinoplasty</span><span class="eyebrow">Case 04</span></figcaption>
+      </figure>
+      <figure class="ba-card">
+        <img src="images/ba-submental.png" alt="Submental liposuction before and after" loading="lazy">
+        <figcaption><span class="ba-name">Submental Liposuction</span><span class="eyebrow">Case 05</span></figcaption>
+      </figure>
+      <figure class="ba-card">
+        <img src="images/ba-areola.png" alt="Areola reduction with peri-areolar lift before and after" loading="lazy">
+        <figcaption><span class="ba-name">Areola Reduction &amp; Peri‑Areolar Lift</span><span class="eyebrow">Case 06</span></figcaption>
+      </figure>
+    </div>
 
     <div class="gallery-cta-row">
-      <a href="#" class="btn-frame">View Full Gallery — 240+ Cases</a>
+      <a href="gallery.html" class="btn-frame" data-i18n="res.cta">View Full Gallery — 240+ Cases</a>
     </div>
   </div>
 </section>
@@ -268,9 +257,9 @@
     <div class="journey-head">
       <div class="section-eyebrow">
         <span class="rule-line"></span>
-        <span class="eyebrow eyebrow--gold">IV · The Experience</span>
+        <span class="eyebrow eyebrow--gold" data-i18n="exp.kicker">IV · The Experience</span>
       </div>
-      <h2 class="display section-h2">
+      <h2 class="display section-h2" data-i18n-html="exp.h2">
         Concierge from<br>first call to<br><span class="ital">final result.</span>
       </h2>
     </div>
@@ -278,23 +267,23 @@
     <div class="journey-grid">
       <div class="journey-step">
         <div class="journey-num">01</div>
-        <h3 class="journey-title">Consultation</h3>
-        <p class="journey-desc">A private 60‑minute meeting with Dr. Walker — review of goals, anatomy, and a candid discussion of options. No pressure, no upsell.</p>
+        <h3 class="journey-title" data-i18n="exp.s1.t">Consultation</h3>
+        <p class="journey-desc" data-i18n="exp.s1.d">A private 60‑minute meeting with Dr. Walker — review of goals, anatomy, and a candid discussion of options. No pressure, no upsell.</p>
       </div>
       <div class="journey-step">
         <div class="journey-num">02</div>
-        <h3 class="journey-title">Bespoke Plan</h3>
-        <p class="journey-desc">A written surgical plan with imaging, recovery timeline, all‑inclusive pricing, and a dedicated patient coordinator.</p>
+        <h3 class="journey-title" data-i18n="exp.s2.t">Bespoke Plan</h3>
+        <p class="journey-desc" data-i18n="exp.s2.d">A written surgical plan with imaging, recovery timeline, all‑inclusive pricing, and a dedicated patient coordinator.</p>
       </div>
       <div class="journey-step">
         <div class="journey-num">03</div>
-        <h3 class="journey-title">Surgery</h3>
-        <p class="journey-desc">Performed at our AAAHC‑accredited surgical suite or partner hospital, by Dr. Walker, with board‑certified anesthesia.</p>
+        <h3 class="journey-title" data-i18n="exp.s3.t">Surgery</h3>
+        <p class="journey-desc" data-i18n="exp.s3.d">Performed at our AAAHC‑accredited surgical suite or partner hospital, by Dr. Walker, with board‑certified anesthesia.</p>
       </div>
       <div class="journey-step">
         <div class="journey-num">04</div>
-        <h3 class="journey-title">Recovery</h3>
-        <p class="journey-desc">In‑house lymphatic massage, scar management, ZO Skin Health protocols, and concierge follow‑up for as long as you need it.</p>
+        <h3 class="journey-title" data-i18n="exp.s4.t">Recovery</h3>
+        <p class="journey-desc" data-i18n="exp.s4.d">In‑house lymphatic massage, scar management, ZO Skin Health protocols, and concierge follow‑up for as long as you need it.</p>
       </div>
     </div>
   </div>
@@ -307,16 +296,16 @@
       <div class="testimonials-aside">
         <div class="section-eyebrow">
           <span class="rule-line"></span>
-          <span class="eyebrow eyebrow--gold">V · In Their Words</span>
+          <span class="eyebrow eyebrow--gold" data-i18n="tst.kicker">V · In Their Words</span>
         </div>
-        <h2 class="display section-h2--xs">
+        <h2 class="display section-h2--xs" data-i18n-html="tst.h2">
           Letters<br>from <span class="ital">patients.</span>
         </h2>
         <div class="rating-row">
           <div class="rating-num">4.9</div>
           <div>
             <div class="rating-stars">★★★★★</div>
-            <div class="rating-meta">312 verified reviews · Google · RealSelf</div>
+            <div class="rating-meta" data-i18n="tst.meta">312 verified reviews · Google · RealSelf</div>
           </div>
         </div>
       </div>
@@ -360,13 +349,13 @@
       <div>
         <div class="section-eyebrow">
           <span class="rule-line"></span>
-          <span class="eyebrow eyebrow--gold">VI · Journal</span>
+          <span class="eyebrow eyebrow--gold" data-i18n="jrnl.kicker">VI · Journal</span>
         </div>
-        <h2 class="display section-h2--small">
+        <h2 class="display section-h2--small" data-i18n-html="jrnl.h2">
           Notes from the<br><span class="ital">practice.</span>
         </h2>
       </div>
-      <a href="#" class="btn-link">All Articles →</a>
+      <a href="#" class="btn-link" data-i18n="jrnl.cta">All Articles →</a>
     </div>
     <div class="journal-grid">
       <a href="#" class="journal-card">
@@ -413,22 +402,26 @@
       <div>
         <div class="section-eyebrow">
           <span class="rule-line"></span>
-          <span class="eyebrow eyebrow--gold-bright">VII · Begin</span>
+          <span class="eyebrow eyebrow--gold-bright" data-i18n="ctc.kicker">VII · Begin</span>
         </div>
-        <h2 class="display" style="font-size: clamp(48px, 6vw, 110px);">
+        <h2 class="display contact-h2" data-i18n-html="ctc.h2">
           Schedule a<br><span class="ital">private</span><br>consultation.
         </h2>
-        <p class="contact-lede">We'll respond within one business day. All inquiries are confidential.</p>
+        <p class="contact-lede" data-i18n="ctc.lede">We'll respond within one business day. All inquiries are confidential.</p>
+        <div class="contact-cta-row">
+          <a href="https://book2.getweave.com/472bdcfd-6d85-4f9f-9ec6-1f28ffc9738b/request-appointment?source=WEBSITE"
+             class="btn-gold" target="_blank" rel="noopener noreferrer" data-i18n="ctc.book">Book Now Online →</a>
+        </div>
         <div class="contact-block">
-          <div class="eyebrow">Office</div>
+          <div class="eyebrow" data-i18n="ctc.office">Office</div>
           <div class="contact-text">
-            12950 Dallas Parkway, Suite 200<br>
+            12950 Dallas Parkway, STE 200<br>
             Frisco, Texas 75034
           </div>
         </div>
         <div class="contact-row">
           <div>
-            <div class="eyebrow">Direct</div>
+            <div class="eyebrow" data-i18n="ctc.direct">Direct</div>
             <a href="tel:4698998758" class="contact-text">(469) 899‑8758</a>
           </div>
           <div>
@@ -441,24 +434,24 @@
       <form class="contact-form" id="consult-form" novalidate>
         <div class="form-row">
           <label class="form-field">
-            <div class="eyebrow">First name</div>
+            <div class="eyebrow" data-i18n="form.first">First name</div>
             <input class="form-input" type="text" name="first_name" required>
           </label>
           <label class="form-field">
-            <div class="eyebrow">Last name</div>
+            <div class="eyebrow" data-i18n="form.last">Last name</div>
             <input class="form-input" type="text" name="last_name" required>
           </label>
         </div>
         <label class="form-field">
-          <div class="eyebrow">Email</div>
+          <div class="eyebrow" data-i18n="form.email">Email</div>
           <input class="form-input" type="email" name="email" required>
         </label>
         <label class="form-field">
-          <div class="eyebrow">Phone</div>
+          <div class="eyebrow" data-i18n="form.phone">Phone</div>
           <input class="form-input" type="tel" name="phone">
         </label>
         <label class="form-field">
-          <div class="eyebrow">Procedure of interest</div>
+          <div class="eyebrow" data-i18n="form.proc">Procedure of interest</div>
           <select class="form-select" name="procedure">
             <option>—</option>
             <option>Face</option>
@@ -470,11 +463,11 @@
           </select>
         </label>
         <label class="form-field">
-          <div class="eyebrow">Message</div>
+          <div class="eyebrow" data-i18n="form.msg">Message</div>
           <textarea class="form-textarea" rows="3" name="message"></textarea>
         </label>
-        <button type="submit" class="form-submit">Request Consultation →</button>
-        <div class="form-disclaimer">By submitting, you agree to our privacy policy. Not for emergencies.</div>
+        <button type="submit" class="form-submit" data-i18n="form.submit">Request Consultation →</button>
+        <div class="form-disclaimer" data-i18n="form.disc">By submitting, you agree to our privacy policy. Not for emergencies.</div>
       </form>
     </div>
   </div>
@@ -485,35 +478,51 @@
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
-      <div>
-        <div class="footer-brand-mark">WALKER</div>
-        <div class="footer-brand-sub">plastic surgery · frisco</div>
-        <p class="footer-brand-blurb">Bespoke aesthetic and reconstructive surgery in North Texas, by appointment only.</p>
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Walker Plastic Surgery & Medspa" class="footer-logo-img">
+        <p class="footer-brand-blurb" data-i18n="ftr.blurb">
+          Bespoke aesthetic and reconstructive surgery in North Texas, by appointment only.
+        </p>
+        <div class="footer-contact">
+          <div class="footer-contact-row">
+            <span class="footer-icon" aria-hidden="true">📍</span>
+            <span>12950 Dallas Parkway, STE 200<br>Frisco, Texas 75034</span>
+          </div>
+          <div class="footer-contact-row">
+            <span class="footer-icon" aria-hidden="true">☎</span>
+            <a href="tel:4698998758">469-899-8758</a>
+          </div>
+          <div class="footer-contact-row">
+            <span class="footer-icon" aria-hidden="true">✉</span>
+            <a href="mailto:info@nickwalkermd.com">info@nickwalkermd.com</a>
+          </div>
+        </div>
+        <a href="https://book2.getweave.com/472bdcfd-6d85-4f9f-9ec6-1f28ffc9738b/request-appointment?source=WEBSITE"
+           class="footer-book-btn" target="_blank" rel="noopener noreferrer" data-i18n="ftr.book">Book Now Online</a>
       </div>
       <div class="footer-col">
-        <div class="eyebrow">Procedures</div>
+        <div class="eyebrow" data-i18n="ftr.col.proc">Procedures</div>
         <ul>
-          <li><a href="#">Face</a></li>
-          <li><a href="#">Breast</a></li>
-          <li><a href="#">Body</a></li>
-          <li><a href="#">Med Spa</a></li>
-          <li><a href="#">Non‑Surgical</a></li>
+          <li><a href="#procedures">Face</a></li>
+          <li><a href="#procedures">Breast</a></li>
+          <li><a href="#procedures">Body</a></li>
+          <li><a href="medspa-laser.html">Laser Treatments</a></li>
+          <li><a href="medspa-dermabrasion.html">Dermabrasion</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <div class="eyebrow">Practice</div>
+        <div class="eyebrow" data-i18n="ftr.col.prac">Practice</div>
         <ul>
-          <li><a href="#">Dr. Walker</a></li>
-          <li><a href="#">Philosophy</a></li>
-          <li><a href="#">Surgical Suite</a></li>
-          <li><a href="#">Press</a></li>
-          <li><a href="#">Careers</a></li>
+          <li><a href="about.html">About Dr. Walker</a></li>
+          <li><a href="gallery.html">Before &amp; After</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <div class="eyebrow">Patients</div>
+        <div class="eyebrow" data-i18n="ftr.col.pat">Patients</div>
         <ul>
-          <li><a href="#">Consultation</a></li>
+          <li><a href="#contact">Consultation</a></li>
           <li><a href="#">Financing</a></li>
           <li><a href="#">Forms</a></li>
           <li><a href="#">FAQ</a></li>
@@ -521,23 +530,20 @@
         </ul>
       </div>
       <div class="footer-col">
-        <div class="eyebrow">Visit</div>
-        <ul>
-          <li><a href="#">Frisco Office</a></li>
-          <li><a href="#">Hours</a></li>
-          <li><a href="#">Directions</a></li>
-          <li><a href="#">Parking</a></li>
+        <div class="eyebrow" data-i18n="ftr.col.fol">Follow</div>
+        <ul class="footer-social">
+          <li><a href="https://www.instagram.com/drnickwalker/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.facebook.com/walkerplasticsurgery" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="#">RealSelf</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Walker Plastic Surgery, PLLC</span>
       <div class="footer-bottom-links">
-        <a href="#">Instagram</a>
-        <a href="#">Facebook</a>
-        <a href="#">RealSelf</a>
         <a href="#">Privacy</a>
         <a href="#">Accessibility</a>
+        <a href="#">Sitemap</a>
       </div>
     </div>
   </div>
